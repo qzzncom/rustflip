@@ -2,7 +2,7 @@
 name = "kantu"
 version = "1.3.6"
 homepage = "https://qzzn.com/tools"
-repository = "https://github.com/qzzncom/kantu"
+repository = "https://github.com/qzzncom/rustflip"
 description = "A folder-based image viewer and editor for macOS"
 edition = "2024"
 rust-version = "1.97"

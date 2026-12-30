@@ -1,4 +1,4 @@
-# 看图 Kantu
+# RustFlip 看图
 
 在访达里用「看图」打开一张照片，授权所在文件夹后，按 **←** 看上一张，按 **→** 看下一张。照片按访达的自然顺序排列，长按方向键就能连续翻完整个文件夹。
 
@@ -13,7 +13,7 @@
 
 ## 下载安装
 
-适用于搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。打开 [GitHub Releases](https://github.com/qzzncom/kantu/releases/latest)，下载 arm64 DMG，把「看图」拖入「应用程序」。当前发布包使用作者的本地签名，尚未经过 Apple 公证。
+适用于搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。打开 [GitHub Releases](https://github.com/qzzncom/rustflip/releases/latest)，下载 arm64 DMG，把「看图」拖入「应用程序」。当前发布包使用作者的本地签名，尚未经过 Apple 公证。
 
 [作者网站](https://qzzn.com/tools)也可以从菜单栏「看图 → 关于看图」打开。
 
