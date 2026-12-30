@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleLocalizations</key><array><string>zh-Hans</string><string>en</string></array>
+    <key>CFBundleName</key><string>看图</string>
+    <key>CFBundleDisplayName</key><string>看图</string>
+    <key>CFBundleExecutable</key><string>kantu</string>
+    <key>CFBundleIdentifier</key><string>local.lei.kantu</string>
+    <key>CFBundleIconFile</key><string>Kantu.icns</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.3.6</string>
+    <key>CFBundleVersion</key><string>136</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.photography</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSHumanReadableCopyright</key><string>看图 · Rust + Native Shell</string>
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeName</key><string>图片</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>Alternate</string>
+            <key>LSItemContentTypes</key>
+            <array>
+                <string>public.jpeg</string><string>public.png</string>
+                <string>public.heic</string><string>public.heif</string>
+                <string>public.avif</string><string>org.webmproject.webp</string>
+                <string>com.compuserve.gif</string><string>public.tiff</string>
+                <string>com.microsoft.bmp</string><string>com.microsoft.ico</string>
+                <string>com.canon.cr2-raw-image</string><string>com.adobe.raw-image</string>
+            </array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeName</key><string>图片文件夹</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>Alternate</string>
+            <key>LSItemContentTypes</key><array><string>public.folder</string></array>
+        </dict>
+    </array>
+</dict>
+</plist>

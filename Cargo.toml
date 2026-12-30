@@ -1,0 +1,31 @@
+[package]
+name = "kantu"
+version = "1.3.6"
+homepage = "https://qzzn.com/tools"
+repository = "https://github.com/qzzncom/kantu"
+description = "A folder-based image viewer and editor for macOS"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+
+[dependencies]
+libc = "0.2"
+image = { version = "=0.25.10", default-features = false, features = ["jpeg", "png"] }
+fast_image_resize = "=6.2.0"
+tokio = { version = "1", features = ["sync"] }
+nsh-core = "=0.10.1"
+nsh-base = { version = "=0.10.1", default-features = false }
+nsh-platform-macos = { version = "=0.10.1", default-features = false }
+nsh-platform-apple = "=0.10.1"
+objc2-core-foundation = { version = "=0.3.2", default-features = false, features = ["std", "CFURL", "CFArray", "CFData", "CFString", "CFDictionary", "CFNumber"] }
+objc2-core-graphics = { version = "=0.3.2", default-features = false, features = ["std", "CGBitmapContext", "CGImage", "CGContext", "CGColorSpace", "CGDataProvider"] }
+objc2-image-io = { version = "=0.3.2", default-features = false, features = ["std", "CGImageDestination","CGImageProperties","CGImageSource","objc2-core-graphics"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+strip = "debuginfo"
+
+[build-dependencies]
+cc = "1"
